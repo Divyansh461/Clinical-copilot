@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Byte Clinic</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Roboto:wght@300;400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Byte Clinic</h1>
+    <p class="subtitle">Empowering precision care with AI</p>
+
+    <div class="btn-row">
+      <button class="main-btn">Clinical Copilot</button>
+      <a href="#" class="button-link">Join Community</a>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-card">
+        <span class="stat-icon">👨‍⚕️</span>
+        <span class="stat-value">500+</span>
+        <span class="stat-label">Patients Served</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon">💼</span>
+        <span class="stat-value">100+</span>
+        <span class="stat-label">Cases Solved</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon">🩺</span>
+        <span class="stat-value">50+</span>
+        <span class="stat-label">Consultations</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-icon">🔬</span>
+        <span class="stat-value">200+</span>
+        <span class="stat-label">Workshops</span>
+      </div>
+    </div>
+
+    <div class="nav-row">
+      <button class="nav-btn">🏠</button>
+      <button class="nav-btn">👤</button>
+      <button class="nav-btn">💬</button>
+      <button class="nav-btn">❓</button>
+      <button class="nav-btn">📞</button>
+    </div>
+  </div>
+
+  <!-- Floating Query Button -->
+  <button id="queryBtn" title="Mention your clinical query">Mention your query</button>
+
+  <!-- Modal -->
+  <div id="queryModal">
+    <div id="modalContent">
+      <span id="closeModal">&times;</span>
+      <h3>Enter Clinical Query</h3>
+      <textarea id="clinicalQuery" placeholder="Type your clinical question here..."></textarea>
+      <button id="submitQuery">Submit</button>
+    </div>
+  </div>
+
+  <!-- Response Section -->
+  <div id="responseContainer"></div>
+
+  <div style="height: 1500px;"></div>
+  
+  <script src="main.js"></script>
+</body>
+</html>
+
